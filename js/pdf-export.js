@@ -182,7 +182,12 @@
           }).from(sheet).toCanvas();
           if(asImage){
             const canvas=await worker.get('canvas');
-            const a=node('a');a.download=filename.slice(0,-4)+(pages.length>1?'-'+(i+1):'')+'.png';a.href=canvas.toDataURL('image/png');a.click();continue;
+            const a=node('a');a.download=filename.slice(0,-4)+(pages.length>1?'-'+(i+1):'')+'.png';const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
+            if(!blob)throw Error('PNG');
+            a.href=URL.createObjectURL(blob);
+            viewer.append(a);a.click();a.remove();
+            setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+            continue;
           }
           if(!i) pdf=await worker.toPdf().get('pdf');
           else {

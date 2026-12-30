@@ -286,6 +286,7 @@ async function boot(){
  if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js')
 }
 boot().catch(e=>toast(e.message))
+addEventListener('hashchange',()=>location.reload())
 addEventListener('load',()=>{if(db&&!locked)render()})
 let dateTarget,dm
 const picker=document.createElement('dialog')

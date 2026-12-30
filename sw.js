@@ -1,7 +1,7 @@
 // Bump version when publishing changed UI assets.
 const scopeURL = self.registration.scope;
 const prefix = 'taraz:' + scopeURL + ':';
-const version = prefix + 'v3';
+const version = prefix + 'v4';
 const shell = [
   'index.html', 'css/style.css', 'manifest.json',
   'js/accounting.js', 'js/api.js', 'js/bank.js', 'js/app.js', 'js/pdf-export.js',
