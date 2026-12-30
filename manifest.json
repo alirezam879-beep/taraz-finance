@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "تراز | حسابداری و مدیریت مالی",
+  "short_name": "تراز",
+  "lang": "fa-IR",
+  "dir": "rtl",
+  "description": "مدیریت حساب، تراکنش، فاکتور و بودجه به تومان",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f7fb",
+  "theme_color": "#6749e8",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {"src": "./icons/icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any"},
+    {"src": "./icons/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any"},
+    {"src": "./icons/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable"}
+  ]
+}
